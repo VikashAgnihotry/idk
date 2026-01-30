@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <img id="valentineGif" src="https://media.tenor.com/I7KdKZkRkFkAAAAi/bubu-dudu-bubu.gif" alt="Cute Bubu Dudu"
+            class="gif-style">
+        <h1>Will you be my Valentine? 💖</h1>
+        <div class="options">
+            <button id="yesBtn">Yes! 🥰</button>
+            <button id="noBtn">No 😢</button>
+        </div>
+        <div id="celebration" class="hidden">
+            <h2>Yay! I love you! ❤️</h2>
+            <p>Happy Valentine's Day!</p>
+        </div>
+
+        <!-- Background Music -->
+        <!-- Replace the src with "music.mp3" to use a local file -->
+        <audio id="bgMusic" loop>
+            <source src="song.mp3" type="audio/mp3">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
